@@ -622,6 +622,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [1791-find-center-of-star-graph](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1791-find-center-of-star-graph) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
+| [2076-process-restricted-friend-requests](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2076-process-restricted-friend-requests) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -687,6 +688,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [1254-number-of-closed-islands](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2076-process-restricted-friend-requests) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
