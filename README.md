@@ -310,6 +310,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [3331-find-subtree-sizes-after-changes](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -663,6 +664,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -694,6 +696,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
