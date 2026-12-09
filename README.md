@@ -140,6 +140,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2747-count-zero-request-servers) |
@@ -206,6 +207,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2301-match-substring-after-replacement](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -303,6 +305,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -901,4 +904,8 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
