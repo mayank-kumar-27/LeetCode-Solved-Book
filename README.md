@@ -325,6 +325,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [3863-minimum-operations-to-sort-a-string](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -416,6 +417,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
