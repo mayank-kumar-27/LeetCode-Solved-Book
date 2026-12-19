@@ -132,6 +132,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [1872-stone-game-viii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1882-process-tasks-using-servers) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -311,6 +312,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [1844-replace-all-digits-with-characters](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1844-replace-all-digits-with-characters) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1927-sum-game](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -421,6 +423,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [0287-find-the-duplicate-number](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
