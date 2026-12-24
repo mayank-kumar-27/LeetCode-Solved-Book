@@ -252,6 +252,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | ------- |
 | [0067-add-binary](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -833,6 +834,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
