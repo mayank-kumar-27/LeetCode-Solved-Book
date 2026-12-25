@@ -256,6 +256,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [0367-valid-perfect-square](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1137-n-th-tribonacci-number) |
@@ -546,6 +547,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [0404-sum-of-left-leaves](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0404-sum-of-left-leaves) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0938-range-sum-of-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -568,6 +570,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [0301-remove-invalid-parentheses](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0672-bulb-switcher-ii) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -632,6 +635,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [0287-find-the-duplicate-number](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1386-cinema-seat-allocation](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
