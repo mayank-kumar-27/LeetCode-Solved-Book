@@ -624,6 +624,7 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0074-search-a-2d-matrix) |
 | [0222-count-complete-tree-nodes](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0704-binary-search) |
@@ -980,4 +981,8 @@ Each problem may include solutions in **C, Python, Java**, or any combination of
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mayank-kumar-27/LeetCode-Solved-Book/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
